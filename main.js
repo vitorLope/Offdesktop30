@@ -5,7 +5,7 @@ const { createServer } = require('./server');
 const { startRemote } = require('./remote');
 
 const PORT = 4455;
-const SITE_URL = 'https://goiabss.github.io/Offdesktop/';
+const SITE_URL = 'https://vitorlope.github.io/Offdesktop30/';
 let tray, countdownWin, pairWin, remote, timer = null, endsAt = 0;
 
 if (!app.requestSingleInstanceLock()) app.quit();
